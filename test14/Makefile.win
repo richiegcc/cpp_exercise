@@ -1,0 +1,47 @@
+# Project: 项目14
+# Makefile created by Dev-C++ 6.7.5
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+OBJ      = test.o 贪心活动时间区间.o 矩阵鞍点.o 插入排序移动次数.o 螺旋数组.o dp网格路径计数.o dp网格路径计数.o
+LINKOBJ  = test.o 贪心活动时间区间.o 矩阵鞍点.o 插入排序移动次数.o 螺旋数组.o dp网格路径计数.o dp网格路径计数.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW32/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW32/mingw32/lib" -g3 -lwinmm -lgdiplus -static
+INCS     = -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include" -I"c:/program files (x86)/dev-cpp/mingw32/include" -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include-fixed"
+CXXINCS  = -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include/c++" -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include/c++/mingw32" -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include/c++/backward" -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include" -I"c:/program files (x86)/dev-cpp/mingw32/include" -I"c:/program files (x86)/dev-cpp/mingw32/lib/gcc/mingw32/9.2.0/include-fixed"
+BIN      = 项目14.exe
+CXXFLAGS = $(CXXINCS) -Wall -Wextra -g3 -fexec-charset=UTF-8
+ENCODINGS = -finput-charset=utf-8 -fexec-charset=gbk
+CFLAGS   = $(INCS) -Wall -Wextra -g3 -fexec-charset=UTF-8
+RM       = del /q /f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o "$(BIN)" $(LIBS)
+
+test.o: test.cpp
+	$(CPP) -c test.cpp -o test.o $(CXXFLAGS) 
+
+贪心活动时间区间.o: 贪心活动时间区间.cpp
+	$(CPP) -c 贪心活动时间区间.cpp -o 贪心活动时间区间.o $(CXXFLAGS) 
+
+矩阵鞍点.o: 矩阵鞍点.cpp
+	$(CPP) -c 矩阵鞍点.cpp -o 矩阵鞍点.o $(CXXFLAGS) 
+
+插入排序移动次数.o: 插入排序移动次数.cpp
+	$(CPP) -c 插入排序移动次数.cpp -o 插入排序移动次数.o $(CXXFLAGS) 
+
+螺旋数组.o: 螺旋数组.cpp
+	$(CPP) -c 螺旋数组.cpp -o 螺旋数组.o $(CXXFLAGS) 
+
+dp网格路径计数.o: dp网格路径计数.cpp
+	$(CPP) -c dp网格路径计数.cpp -o dp网格路径计数.o $(CXXFLAGS) 
+
+dp网格路径计数.o: dp网格路径计数.cpp
+	$(CPP) -c dp网格路径计数.cpp -o dp网格路径计数.o $(CXXFLAGS) 
