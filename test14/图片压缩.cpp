@@ -45,6 +45,7 @@ cx cxcs[256];
 int main() {
 	int n;
 	int a[100][100];
+	std::map<int,int> map1;
 	cin >> n;
 	for (int i = 0; i < n; i++) {
 		string b;
@@ -60,9 +61,15 @@ int main() {
 			cxcs[h].cxs++;
 			cxcs[h].v = h;
 			cxcs[h].v2 = c;
+			map1[h] = cxcs[h].cxs;
 			LOG("h = %d cxcs[h].cxs = %d\n", h, cxcs[h].cxs);
 		}		
 	}
+	
+	for(auto i: map1) {
+		LOG("map[%d]=%d\n", i.first, i.second);
+	}
+	LOG("map size: %d\n", map1.size());
 	sort(cxcs, cxcs + 256, gz);
 	
 	
