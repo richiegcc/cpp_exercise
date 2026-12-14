@@ -15,7 +15,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 int qh16(string a) {
-	int k = 0;
+	int k = a.size() - 1;
 	int qh10 = 0;
 	for (int i = 0; i < 2; i++) {
 		if (a[i] >= 'A' && a[i] <= 'F') {
@@ -64,12 +64,12 @@ int main() {
 			c += b[j + 1];
 			h = qh16(c);
 			a[i][j/2] = h;
-			LOG("a[%d][%d] = %d\n", i, j/2, a[i][j/2]);
+//			LOG("a[%d][%d] = %d\n", i, j/2, a[i][j/2]);
 			cxcs[h].cxs++;
 			cxcs[h].v = h;
 			cxcs[h].v2 = c;
 			map1[h] = cxcs[h].cxs;
-			LOG("h = %d cxcs[h].cxs = %d\n", h, cxcs[h].cxs);
+//			LOG("h = %d cxcs[h].cxs = %d\n", h, cxcs[h].cxs);
 		}		
 	}
 	
@@ -84,7 +84,7 @@ int main() {
 		if (i < 16) {
 			cxcs[i].bh = i;
 		}
-		LOG("cxcs[i].cxs = %d cxs,cxcs[i].v = %d cxcs[i].bh = %d\n", cxcs[i].cxs, cxcs[i].v, cxcs[i].bh);
+//		LOG("cxcs[i].cxs = %d cxs,cxcs[i].v = %d cxcs[i].bh = %d\n", cxcs[i].cxs, cxcs[i].v, cxcs[i].bh);
 	}
 	int d[16];
 	cx dd[16];
@@ -107,9 +107,9 @@ int main() {
 				m++;
 			}
 			sort(dd, dd + 16, gz2);
-			LOG("已成功排序%d次\n",j + 1);
+//			LOG("已成功排序%d次\n",j + 1);
 			a[i][j] = dd[0].v3;
-			LOG("a[i][j] = %d\n",a[i][j]);
+//			LOG("a[i][j] = %d\n",a[i][j]);
 		}
 	}
 	for(int i = 0;i < n;i++){
