@@ -9,6 +9,7 @@ int main(){
 			return 0;
 		}
 	}
+	cout << std::endl;
 	cout << -1;
 	return 0;
 }
