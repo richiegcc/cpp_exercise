@@ -1,0 +1,17 @@
+编程单词：
+App = Application
+OS = Operating System
+URL = Uniform Resource Locator
+HTML = HyperText Markup Language
+API = Application Programming Interface
+
+
+git frequent action
+==================
+git log  # view commit log info
+git diff
+git commit -m "xxx" -action
+git push
+git status
+git branch
+git pull
